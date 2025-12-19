@@ -3,11 +3,11 @@ package main
 import (
 	"fmt"
 
-	"github.com/R3n3r0/filter-gorm/example/models"
-	"github.com/R3n3r0/filter-gorm/example/models/filter"
-	"github.com/R3n3r0/filter-gorm/example/models/filter/base_filters"
-	"github.com/R3n3r0/filter-gorm/example/repository"
-	"github.com/R3n3r0/filter-gorm/filter_helper"
+	"github.com/savernike/filter-gorm/example/models"
+	"github.com/savernike/filter-gorm/example/models/filter"
+	"github.com/savernike/filter-gorm/example/models/filter/base_filters"
+	"github.com/savernike/filter-gorm/example/repository"
+	"github.com/savernike/filter-gorm/filter_helper"
 	"gorm.io/driver/sqlite"
 	"gorm.io/gorm"
 )

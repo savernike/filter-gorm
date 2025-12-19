@@ -1,4 +1,4 @@
-module github.com/R3n3r0/filter-gorm
+module github.com/savernike/filter-gorm
 
 go 1.23
 

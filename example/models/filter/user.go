@@ -3,7 +3,7 @@ package filter
 import (
 	"time"
 
-	"github.com/R3n3r0/filter-gorm/example/models/filter/base_filters"
+	"github.com/savernike/filter-gorm/example/models/filter/base_filters"
 )
 
 type UserFilter struct {

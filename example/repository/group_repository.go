@@ -1,8 +1,8 @@
 package repository
 
 import (
-	"github.com/R3n3r0/filter-gorm/example/models"
-	"github.com/R3n3r0/filter-gorm/example/models/filter"
+	"github.com/savernike/filter-gorm/example/models"
+	"github.com/savernike/filter-gorm/example/models/filter"
 )
 
 type GroupRepository interface {
